@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLOG INTRODUTÓRIO</title>
+</head>
+<body>
+    <h1 style="font-family: Arial, sans-serif; font-size: 60px; color: gray;"><i>Explicação HTML</i></h1>
+    <hr/>
+    <h2 id="indice">ÍNDICES</h2>
+    <ul>
+        <li><a href="#definicao">DEFINIÇÃO</a></li>
+        <li><a href="#comandos">COMANDOS</a></li>
+        <li><a href="#inclusao">INCLUSÃO COM HTML</a></li>
+        <li><a href="#referencias">REFERÊNCIAS</a></li>
+    </ul>
+    <hr/>
+
+    <h2 id="definicao"><i>DEFINIÇÃO HTML</i></h2>
+    <small><a href="#indice">Voltar</a></small>
+    <p>HTML, ou <mark>Markup Language (Linguagem de Marcação de Hipertexto)</mark>, é o <i>"esqueleto"</i> de qualquer página web.</p>
+    <p>Pense nele como um blueprint: ele não diz como algo deve parecer (isso <abbr title="Cascading Style Sheets">CSS</abbr>), nem o que fazer quando o usuário clica (JavaScript), mas sim o que é cada parte do conteúdo.</p> 
+    <p>Criado por Tim Berners-Lee em 1989-1991 para compartilhar documentos científicos no CERN, o HTML transformou a web em um meio global de informação interconectada.</p> 
+    <p>Hoje, na versão HTML5 (padrão desde 2014, mantido pelo <a href="https://www.w3.org/">W3C<sup>*</sup></a>), ele suporta desde textos simples até apps complexos, garantindo que navegadores como Chrome ou Firefox "entendam" e renderizem o conteúdo de forma consistente.</p>
+    <blockquote cite="">
+        W3C:Uma organização internacional sem fins lucrativos, fundada em 1994 por Tim Berners-Lee, que desenvolve padrões abertos para a World Wide Web, como HTML, CSS e diretrizes de acessibilidade
+    </blockquote>
+    <hr/>
+
+    <h2 id="comandos"><i>ALGUNS COMANDOS</i></h2>
+    <small><a href="#indice">Voltar</a></small>
+    <table border="1" cellspacing="5" cellpadding="10" >
+        <thead>
+            <tr>
+                <th>COMANDO</th>
+                <th>UTILIDADE</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td><strong>head</strong></td>
+                <td>Contém metadados como título e links para CSS.</td>
+            </tr>
+            <tr>
+                <td><strong>body</strong></td>
+                <td>Contém o conteúdo visível da página.</td>
+            </tr>
+            <tr>
+                <td><strong>a href="url"</strong></a></td>
+                <td>Cria links hipertexto clicáveis.</td>
+            </tr>
+
+            <tr>
+                <td><strong>input</strong></td>
+                <td>Campos de entrada em formulários (ex.: text, email).</td>
+            </tr>
+            <tr>
+                <td><strong>ul</strong></td>
+                <td>Listas não ordenadas</td>
+            </tr>
+            <tr>
+                <td><strong>ol</strong></td>
+                <td>Listas Ordenadas</td>
+            </tr>
+            <tr>
+                <td><strong>div</strong></td>
+                <td>Agrupa elementos para layout e estilo.</td>
+            </tr>
+            <tr>
+                <td><strong>form</strong></td>
+                <td>Cria formulários para entrada de dados.</td>
+            </tr>
+
+            <tr>
+                <td><strong>main</strong></td>
+                <td>Representa o conteúdo principal da página (uma só).</td>
+            </tr>
+            <tr>
+                <td><strong>nav</strong></td>
+                <td>Define blocos de navegação, como menus.</td>
+            </tr>
+            <tr>
+                <td><strong>footer</strong></td>
+                <td>Marca o rodapé da página ou seção.</td>
+            </tr>
+            <tr>
+                <td><strong>section</strong></td>
+                <td>Agrupa conteúdo temático, como capítulos.</td>
+            </tr>
+            <tr>
+                <td><strong>article</strong></td>
+                <td>Define conteúdo independente, como posts de blog.</td>
+            </tr>
+        </tbody>
+    </table>
+    <blockquote>
+        <p><strong>TABELA DOS COMANDOS</strong></p>
+    </blockquote>
+    <hr/>
+
+    <h2 id="inclusao"><i>INCLUSÃO COM HTML</i></h2>
+    <small><a href="#indice">Voltar</a></small>
+
+    <p>A acessibilidade (ou "a11y", termo que resume as 11 letras entre "a" e "y") no HTML é essencial para tornar sites e páginas web usáveis por todos, incluindo pessoas com deficiências visuais, auditivas, motoras ou cognitivas.</p>
+    <p>O objetivo é seguir diretrizes como as WCAG (Web Content Accessibility Guidelines) do W3C, garantindo que o conteúdo seja perceptível, operável, compreensível e robusto.</p>
+    <p>No HTML puro, isso se faz principalmente com tags semânticas, atributos nativos e estrutura lógica – sem precisar de JavaScript ou CSS avançado.</p>
+    
+    <h3>Por Que Acessibilidade Importa no HTML?</h3>
+        <ul>
+            <li>Inclusão:
+                Cerca de 15% da população mundial tem alguma deficiência. Leitores de tela (como NVDA ou VoiceOver) dependem de uma estrutura semântica para "ler" a página logicamente.
+            </li>
+            <li>
+                SEO e Legal:Sites acessíveis rankeiam melhor no Google (que usa semântica para indexar) e evitam multas em leis como a LGPD ou a Lei Brasileira de Inclusão (Estatuto da Pessoa com Deficiência).</li>
+            <li>
+                Princípios Básicos:Use linguagem natural, contraste de cores (via CSS, mas HTML ajuda na estrutura), e evite barreiras como imagens sem descrição ou tabelas confusas.</li>
+        </ul>
+    
+        <h3>Dicas Gerais de Acessibilidade no HTML Puro</h3>
+        <ol>
+            <li>Estrutura Semântica: Prefira tags como header, main, nav, article e footer em vez de div genérico. Elas dizem ao leitor de tela "o que" é o conteúdo (ex.: main é o foco principal).</li>
+            <li>Imagens e Mídia: Sempre use alt="descrição concisa" em img. Para imagens decorativas, use alt="" vazio. Em vídeos (video), adicione track kind="subtitles"> para legendas.</li>
+            <li>Links e Navegação: Descreva links com texto claro (ex.: a href="/contato">Entre em contato em vez de "Clique aqui"). Use nav para menus principais.</li>
+            <li>Textos: Evite tags puramente visuais como b (use strong para ênfase semântica). Para abreviações, adicione title="explicação" </li>
+        </ol>
+    <hr/>
+    <h2 id="referencias"><u>REFERÊNCIAS UTILIZADAS</u></h2>
+    <small><a href="#indice">Voltar</a></small>
+
+    <ul>
+        <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML">Definiçao de Java</a></li>
+        <li><a href="https://www.treinaweb.com.br/blog/acessibilidade-no-html">Acessibilidade</a></li>
+        <li><a href="https://www.lsi.usp.br/~help/html/comandos.html">Lista de alguns comandos</a></li>
+    </ul>
+    <hr/>
+
+    <footer>
+        Todos os Direitos reservados. Mateus Menezes 2025.
+    </footer>
+</body>
+
+
+</html>
